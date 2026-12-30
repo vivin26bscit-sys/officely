@@ -29,15 +29,6 @@
 3. Clicking "Renew DLC Now" sets `dlcStatus = "Verified"`, extends expiry, reactivates pension, and logs activity.
 4. DBT History button renders monthly treasury transfer references in a modal table.
 
-```mermaid
-flowchart LR
-    U["End User (Citizen / Officer)"] --> UI["Officely SPA UI<br/>(#pension-tracker)"]
-    UI --> MOD["Module Controller<br/>(js/modules-services.js)"]
-    MOD --> STORE["State Store & Helpers<br/>(js/store.js)"]
-    STORE --> LS[("localStorage Persistence<br/>officely_portal_state_v1")]
-    STORE --> DOC["Printable Docs / QR / CSV<br/>(Optional Output)"]
-```
-
 ---
 
 ### How to Launch This Module

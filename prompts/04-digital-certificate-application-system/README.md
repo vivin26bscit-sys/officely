@@ -29,15 +29,6 @@
 3. On verification/issuance, `Officely.genHash("CERT")` creates a unique verification hash.
 4. Preview renders a print-optimized official certificate with QR code via `Officely.showOfficialDoc()`.
 
-```mermaid
-flowchart LR
-    U["End User (Citizen / Officer)"] --> UI["Officely SPA UI<br/>(#certificate-applications)"]
-    UI --> MOD["Module Controller<br/>(js/modules-core.js)"]
-    MOD --> STORE["State Store & Helpers<br/>(js/store.js)"]
-    STORE --> LS[("localStorage Persistence<br/>officely_portal_state_v1")]
-    STORE --> DOC["Printable Docs / QR / CSV<br/>(Optional Output)"]
-```
-
 ---
 
 ### How to Launch This Module

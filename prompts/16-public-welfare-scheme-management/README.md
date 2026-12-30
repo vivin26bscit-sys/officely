@@ -29,15 +29,6 @@
 3. Clicking "Release DBT" transitions status to `Disbursed` and persists the updated date.
 4. Progress bars reflect live budget capacity thresholds (`warning` when > 85%).
 
-```mermaid
-flowchart LR
-    U["End User (Citizen / Officer)"] --> UI["Officely SPA UI<br/>(#welfare-management)"]
-    UI --> MOD["Module Controller<br/>(js/modules-services.js)"]
-    MOD --> STORE["State Store & Helpers<br/>(js/store.js)"]
-    STORE --> LS[("localStorage Persistence<br/>officely_portal_state_v1")]
-    STORE --> DOC["Printable Docs / QR / CSV<br/>(Optional Output)"]
-```
-
 ---
 
 ### How to Launch This Module

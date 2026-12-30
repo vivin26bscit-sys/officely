@@ -29,15 +29,6 @@
 3. If matched, returns standardized record metadata rendered in a verified card with SVG QR code.
 4. If unmatched, displays an explicit invalid/unverified warning state.
 
-```mermaid
-flowchart LR
-    U["End User (Citizen / Officer)"] --> UI["Officely SPA UI<br/>(#document-verification)"]
-    UI --> MOD["Module Controller<br/>(js/modules-core.js)"]
-    MOD --> STORE["State Store & Helpers<br/>(js/store.js)"]
-    STORE --> LS[("localStorage Persistence<br/>officely_portal_state_v1")]
-    STORE --> DOC["Printable Docs / QR / CSV<br/>(Optional Output)"]
-```
-
 ---
 
 ### How to Launch This Module

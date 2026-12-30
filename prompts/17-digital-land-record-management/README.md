@@ -29,15 +29,6 @@
 3. Mutation submissions create a `Mutation Pending` entry stored in `localStorage`.
 4. Patta Extract invokes `Officely.showOfficialDoc()` generating a printable official extract with QR.
 
-```mermaid
-flowchart LR
-    U["End User (Citizen / Officer)"] --> UI["Officely SPA UI<br/>(#land-records)"]
-    UI --> MOD["Module Controller<br/>(js/modules-services.js)"]
-    MOD --> STORE["State Store & Helpers<br/>(js/store.js)"]
-    STORE --> LS[("localStorage Persistence<br/>officely_portal_state_v1")]
-    STORE --> DOC["Printable Docs / QR / CSV<br/>(Optional Output)"]
-```
-
 ---
 
 ### How to Launch This Module

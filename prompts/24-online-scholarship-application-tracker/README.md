@@ -28,15 +28,6 @@
 2. Progress bar width computes `((stage + 1) / 4) * 100%`.
 3. In Officer mode, advancing increments `stage` up to 3 (`DBT Disbursed`) and updates status badge live.
 
-```mermaid
-flowchart LR
-    U["End User (Citizen / Officer)"] --> UI["Officely SPA UI<br/>(#scholarship-tracker)"]
-    UI --> MOD["Module Controller<br/>(js/modules-citizen.js)"]
-    MOD --> STORE["State Store & Helpers<br/>(js/store.js)"]
-    STORE --> LS[("localStorage Persistence<br/>officely_portal_state_v1")]
-    STORE --> DOC["Printable Docs / QR / CSV<br/>(Optional Output)"]
-```
-
 ---
 
 ### How to Launch This Module

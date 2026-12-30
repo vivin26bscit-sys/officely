@@ -29,15 +29,6 @@
 3. Calling next token increments the counter token number and decrements waiting count; approving an e-file updates status and timestamp; toggling a room reserves or releases capacity.
 4. All smart-office state persists automatically in `localStorage`.
 
-```mermaid
-flowchart LR
-    U["End User (Citizen / Officer)"] --> UI["Officely SPA UI<br/>(#smart-office)"]
-    UI --> MOD["Module Controller<br/>(js/modules-citizen.js)"]
-    MOD --> STORE["State Store & Helpers<br/>(js/store.js)"]
-    STORE --> LS[("localStorage Persistence<br/>officely_portal_state_v1")]
-    STORE --> DOC["Printable Docs / QR / CSV<br/>(Optional Output)"]
-```
-
 ---
 
 ### How to Launch This Module

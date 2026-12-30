@@ -29,15 +29,6 @@
 3. Paying a bill marks it `Paid`, records payment date, logs activity, and updates Executive Overview revenue totals.
 4. Receipt button opens a printable Water Supply & Tax Receipt modal.
 
-```mermaid
-flowchart LR
-    U["End User (Citizen / Officer)"] --> UI["Officely SPA UI<br/>(#water-tax)"]
-    UI --> MOD["Module Controller<br/>(js/modules-citizen.js)"]
-    MOD --> STORE["State Store & Helpers<br/>(js/store.js)"]
-    STORE --> LS[("localStorage Persistence<br/>officely_portal_state_v1")]
-    STORE --> DOC["Printable Docs / QR / CSV<br/>(Optional Output)"]
-```
-
 ---
 
 ### How to Launch This Module

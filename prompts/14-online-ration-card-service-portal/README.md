@@ -29,15 +29,6 @@
 3. Adding a family member pushes the entry into `card.members` and increments `riceQuota` by 5 kg.
 4. Smart Card preview generates a printable verified card with Fair Price Shop code.
 
-```mermaid
-flowchart LR
-    U["End User (Citizen / Officer)"] --> UI["Officely SPA UI<br/>(#ration-card)"]
-    UI --> MOD["Module Controller<br/>(js/modules-services.js)"]
-    MOD --> STORE["State Store & Helpers<br/>(js/store.js)"]
-    STORE --> LS[("localStorage Persistence<br/>officely_portal_state_v1")]
-    STORE --> DOC["Printable Docs / QR / CSV<br/>(Optional Output)"]
-```
-
 ---
 
 ### How to Launch This Module

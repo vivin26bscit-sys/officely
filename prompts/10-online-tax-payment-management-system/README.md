@@ -29,15 +29,6 @@
 3. Checkout modal captures simulated payment mode and updates bill to `Paid` with date and mode.
 4. Receipt button invokes `Officely.showOfficialDoc()` to generate a print-ready official receipt.
 
-```mermaid
-flowchart LR
-    U["End User (Citizen / Officer)"] --> UI["Officely SPA UI<br/>(#tax-payment)"]
-    UI --> MOD["Module Controller<br/>(js/modules-services.js)"]
-    MOD --> STORE["State Store & Helpers<br/>(js/store.js)"]
-    STORE --> LS[("localStorage Persistence<br/>officely_portal_state_v1")]
-    STORE --> DOC["Printable Docs / QR / CSV<br/>(Optional Output)"]
-```
-
 ---
 
 ### How to Launch This Module

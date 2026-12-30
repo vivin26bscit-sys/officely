@@ -28,15 +28,6 @@
 3. In Officer mode, changing a status select updates the employee record and writes to `localStorage`.
 4. New employees added via modal are immediately searchable and included in CSV exports.
 
-```mermaid
-flowchart LR
-    U["End User (Citizen / Officer)"] --> UI["Officely SPA UI<br/>(#employee-directory)"]
-    UI --> MOD["Module Controller<br/>(js/modules-core.js)"]
-    MOD --> STORE["State Store & Helpers<br/>(js/store.js)"]
-    STORE --> LS[("localStorage Persistence<br/>officely_portal_state_v1")]
-    STORE --> DOC["Printable Docs / QR / CSV<br/>(Optional Output)"]
-```
-
 ---
 
 ### How to Launch This Module

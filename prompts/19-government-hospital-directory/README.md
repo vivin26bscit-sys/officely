@@ -29,15 +29,6 @@
 3. In Officer mode, "Update Bed Count" edits exact numeric bed counts in the modal.
 4. Changes persist to `localStorage` and refresh KPI totals immediately.
 
-```mermaid
-flowchart LR
-    U["End User (Citizen / Officer)"] --> UI["Officely SPA UI<br/>(#hospital-directory)"]
-    UI --> MOD["Module Controller<br/>(js/modules-citizen.js)"]
-    MOD --> STORE["State Store & Helpers<br/>(js/store.js)"]
-    STORE --> LS[("localStorage Persistence<br/>officely_portal_state_v1")]
-    STORE --> DOC["Printable Docs / QR / CSV<br/>(Optional Output)"]
-```
-
 ---
 
 ### How to Launch This Module

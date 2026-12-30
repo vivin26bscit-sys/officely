@@ -66,21 +66,6 @@ A unified, zero-dependency, offline-ready web and Android application integratin
 4. **Interactive Actions & Cross-Module Integration**: Forms validate input, generate unique prefixed IDs/hashes, append timeline/activity entries, refresh live KPIs/charts (`js/charts.js`), and persist immediately to `localStorage`.
 5. **Output & Packaging**: Printable documents/receipts render through `Officely.showOfficialDoc()` with QR SVG (`Officely.qrSvg()`); `scripts/build-apk.sh` packages everything into a signed `officely.apk` via `aapt2`, `javac`, `d8`, `zipalign`, and `apksigner`.
 
-```mermaid
-flowchart TD
-    USER["End Users<br/>(Citizens • Officers • Verifiers)"] --> PLATFORMAccess Platform
-    PLATFORM -->|Web / Localhost| BROWSER["Browser<br/>http://localhost:8080"]
-    PLATFORM -->|Android Phone| APK["Officely APK<br/>com.officely.egov (WebView)"]
-    BROWSER --> SHELL["SPA Shell & Router<br/>(index.html + js/app.js)"]
-    APK --> SHELL
-    SHELL --> M1["Core Modules #01–#09<br/>(js/modules-core.js)"]
-    SHELL --> M2["Services & Records #10–#17<br/>(js/modules-services.js)"]
-    SHELL --> M3["Citizen & Smart Office #18–#25<br/>(js/modules-citizen.js)"]
-    M1 & M2 & M3 --> STORE["State Store & Verification Engine<br/>(js/store.js + js/data.js)"]
-    STORE --> LS[("localStorage Persistence")]
-    STORE --> OUT["Charts, District Map,<br/>Printable PDF/QR & CSV/JSON"]
-```
-
 ---
 
 ## Project Structure

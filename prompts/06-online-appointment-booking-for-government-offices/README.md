@@ -29,15 +29,6 @@
 3. On submit, a new booking and token are saved into `Officely.state.appointments`.
 4. Entry Pass modal invokes `Officely.showOfficialDoc()` with QR code for printing or mobile display.
 
-```mermaid
-flowchart LR
-    U["End User (Citizen / Officer)"] --> UI["Officely SPA UI<br/>(#appointment-booking)"]
-    UI --> MOD["Module Controller<br/>(js/modules-core.js)"]
-    MOD --> STORE["State Store & Helpers<br/>(js/store.js)"]
-    STORE --> LS[("localStorage Persistence<br/>officely_portal_state_v1")]
-    STORE --> DOC["Printable Docs / QR / CSV<br/>(Optional Output)"]
-```
-
 ---
 
 ### How to Launch This Module

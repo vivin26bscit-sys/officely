@@ -29,15 +29,6 @@
 3. Extract button invokes `Officely.showOfficialDoc()` with valuation and ownership chain details.
 4. Holding numbers resolve immediately in Module #08.
 
-```mermaid
-flowchart LR
-    U["End User (Citizen / Officer)"] --> UI["Officely SPA UI<br/>(#property-records)"]
-    UI --> MOD["Module Controller<br/>(js/modules-citizen.js)"]
-    MOD --> STORE["State Store & Helpers<br/>(js/store.js)"]
-    STORE --> LS[("localStorage Persistence<br/>officely_portal_state_v1")]
-    STORE --> DOC["Printable Docs / QR / CSV<br/>(Optional Output)"]
-```
-
 ---
 
 ### How to Launch This Module

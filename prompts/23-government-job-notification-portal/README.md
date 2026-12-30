@@ -27,15 +27,6 @@
 2. Submitting the application modal sets `job.applied = true`, inserts a new `JAPP-XXX` entry into `jobApplications`, and switches to the tracker tab.
 3. All applications persist in `localStorage`.
 
-```mermaid
-flowchart LR
-    U["End User (Citizen / Officer)"] --> UI["Officely SPA UI<br/>(#job-notifications)"]
-    UI --> MOD["Module Controller<br/>(js/modules-citizen.js)"]
-    MOD --> STORE["State Store & Helpers<br/>(js/store.js)"]
-    STORE --> LS[("localStorage Persistence<br/>officely_portal_state_v1")]
-    STORE --> DOC["Printable Docs / QR / CSV<br/>(Optional Output)"]
-```
-
 ---
 
 ### How to Launch This Module

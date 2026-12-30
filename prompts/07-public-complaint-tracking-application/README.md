@@ -29,15 +29,6 @@
 3. Timeline maps completed stages, highlights the current stage, and lists any extra follow-up remarks.
 4. Escalation, remark, or resolution actions append timestamped audit entries and persist state.
 
-```mermaid
-flowchart LR
-    U["End User (Citizen / Officer)"] --> UI["Officely SPA UI<br/>(#complaint-tracking)"]
-    UI --> MOD["Module Controller<br/>(js/modules-core.js)"]
-    MOD --> STORE["State Store & Helpers<br/>(js/store.js)"]
-    STORE --> LS[("localStorage Persistence<br/>officely_portal_state_v1")]
-    STORE --> DOC["Printable Docs / QR / CSV<br/>(Optional Output)"]
-```
-
 ---
 
 ### How to Launch This Module

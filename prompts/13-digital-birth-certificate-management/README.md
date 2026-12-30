@@ -29,15 +29,6 @@
 3. In Officer mode, Registrar approves the record, assigning `Issued` status and verification hash.
 4. Certificate preview prints Form 5 via `Officely.showOfficialDoc()` and is immediately searchable in `#document-verification`.
 
-```mermaid
-flowchart LR
-    U["End User (Citizen / Officer)"] --> UI["Officely SPA UI<br/>(#birth-certificate)"]
-    UI --> MOD["Module Controller<br/>(js/modules-services.js)"]
-    MOD --> STORE["State Store & Helpers<br/>(js/store.js)"]
-    STORE --> LS[("localStorage Persistence<br/>officely_portal_state_v1")]
-    STORE --> DOC["Printable Docs / QR / CSV<br/>(Optional Output)"]
-```
-
 ---
 
 ### How to Launch This Module

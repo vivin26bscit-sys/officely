@@ -29,15 +29,6 @@
 3. Schemes are evaluated against `maxIncome`, `minAge..maxAge`, and `occupation` criteria.
 4. Bookmarking or applying updates `Officely.state.schemes` and persists immediately to `localStorage`.
 
-```mermaid
-flowchart LR
-    U["End User (Citizen / Officer)"] --> UI["Officely SPA UI<br/>(#scheme-tracker)"]
-    UI --> MOD["Module Controller<br/>(js/modules-core.js)"]
-    MOD --> STORE["State Store & Helpers<br/>(js/store.js)"]
-    STORE --> LS[("localStorage Persistence<br/>officely_portal_state_v1")]
-    STORE --> DOC["Printable Docs / QR / CSV<br/>(Optional Output)"]
-```
-
 ---
 
 ### How to Launch This Module
