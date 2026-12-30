@@ -587,6 +587,8 @@ kbd {
   flex-wrap: wrap;
   gap: 8px;
   z-index: 1;
+  flex-shrink: 0;
+  justify-content: flex-end;
 }
 
 .module-header {
