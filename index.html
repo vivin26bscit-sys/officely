@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Officely — Smart Government Office &amp; E-Governance Portal</title>
+  <meta name="description" content="Unified digital government portal integrating 25 citizen service, directory, verification, tax, record, welfare, and smart office management modules.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231e3a5f'/%3E%3Cpath d='M16 5L6 10.5v2h20v-2L16 5zm-7 9.5v8h2.5v-8H9zm5.75 0v8h2.5v-8h-2.5zm5.75 0v8H23v-8h-2.5zM6 24.5V27h20v-2.5H6z' fill='%23ffffff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="gov-strip" aria-label="Official Portal Banner">
+    <div class="gov-strip-inner">
+      <span class="gov-strip-badge">
+        <span class="flag-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+        Unified Digital E-Governance Portal &bull; 25 Integrated Systems
+      </span>
+      <span class="gov-strip-meta">Demo Mode (Local Persistence) &bull; Press <kbd>Ctrl</kbd>+<kbd>K</kbd> to Search</span>
+    </div>
+  </div>
+
+  <div class="app-shell">
+    <!-- Sidebar Backdrop (mobile) -->
+    <div id="sidebarBackdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <!-- Navigation Sidebar -->
+    <aside id="sidebar" class="sidebar" aria-label="Primary Module Navigation">
+      <div class="sidebar-brand">
+        <button class="brand-btn" data-route="dashboard" type="button" aria-label="Go to Executive Overview">
+          <div class="brand-logo" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 21h18"/>
+              <path d="M5 21V11"/>
+              <path d="M9.5 21V11"/>
+              <path d="M14.5 21V11"/>
+              <path d="M19 21V11"/>
+              <path d="M2 11l10-7 10 7"/>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <strong>Officely</strong>
+            <span>Smart Governance Suite</span>
+          </div>
+        </button>
+        <button id="sidebarClose" class="icon-btn mobile-only" type="button" aria-label="Close navigation menu">&times;</button>
+      </div>
+
+      <div class="sidebar-search">
+        <input id="sidebarFilter" type="search" placeholder="Filter 25 modules..." aria-label="Filter navigation modules">
+      </div>
+
+      <nav id="sidebarNav" class="sidebar-nav"></nav>
+
+      <div class="sidebar-footer">
+        <div class="role-card">
+          <span class="role-label">Active Mode</span>
+          <div class="role-toggle" role="group" aria-label="Switch portal mode">
+            <button type="button" data-role="citizen" class="role-btn active">Citizen</button>
+            <button type="button" data-role="officer" class="role-btn">Officer</button>
+          </div>
+        </div>
+        <div class="sidebar-actions">
+          <button id="exportAllBtn" class="btn btn-ghost btn-xs" type="button">Export JSON</button>
+          <button id="resetDataBtn" class="btn btn-ghost btn-xs danger-text" type="button">Reset Data</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="menuToggle" class="icon-btn mobile-only" type="button" aria-label="Open navigation menu">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+          </button>
+          <div class="breadcrumb-wrap">
+            <div id="topbarCategory" class="topbar-category">Command Center</div>
+            <h1 id="topbarTitle" class="topbar-title">Executive Overview</h1>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <button id="globalSearchBtn" class="search-trigger" type="button" aria-label="Open global search">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+            <span class="search-trigger-text">Search modules, records, IDs...</span>
+            <kbd>⌘K</kbd>
+          </button>
+          <span id="rolePill" class="badge badge-info desktop-only">Citizen View</span>
+          <button id="notifBtn" class="icon-btn notif-btn" type="button" aria-label="View system alerts">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+            <span id="notifDot" class="notif-dot"></span>
+          </button>
+          <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle light or dark theme" title="Toggle theme">
+            <svg id="themeIcon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <main id="appMain" class="app-main" tabindex="-1"></main>
+
+      <footer class="app-footer">
+        <div><strong>Officely</strong> &mdash; Integrated Smart Government Office &amp; E-Governance Management System</div>
+        <div>All 25 portals active &bull; Client-side persistent storage &bull; Printable official receipts &amp; certificates</div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Global Modal -->
+  <div id="modalOverlay" class="modal-overlay" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <div>
+          <h2 id="modalTitle" class="modal-title">Modal Title</h2>
+          <p id="modalSubtitle" class="modal-subtitle"></p>
+        </div>
+        <button id="modalCloseBtn" class="icon-btn" type="button" aria-label="Close modal">&times;</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+      <div id="modalFooter" class="modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- Command Palette / Global Search -->
+  <div id="paletteOverlay" class="palette-overlay" aria-hidden="true">
+    <div class="palette-dialog" role="dialog" aria-modal="true" aria-label="Global Search">
+      <div class="palette-input-wrap">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        <input id="paletteInput" type="text" placeholder="Jump to any of the 25 systems or search by ID (e.g., GRV-, CERT-, TAX-, DL-)..." autocomplete="off">
+        <button id="paletteCloseBtn" class="btn btn-ghost btn-xs" type="button">Esc</button>
+      </div>
+      <div id="paletteResults" class="palette-results"></div>
+    </div>
+  </div>
+
+  <!-- Toast Stack -->
+  <div id="toastStack" class="toast-stack" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Scripts (regular classic scripts so file:// and GitHub Pages both work seamlessly) -->
+  <script src="js/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/modules-core.js"></script>
+  <script src="js/modules-services.js"></script>
+  <script src="js/modules-citizen.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "name": "officely",
+  "version": "1.0.0",
+  "description": "Officely — Unified Smart Government Office & E-Governance Management System covering 25 citizen and administrative modules.",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "serve": "npx --yes serve . -l 8080",
+    "verify": "node scripts/verify.js"
+  },
+  "keywords": [
+    "e-governance",
+    "government-portal",
+    "smart-office",
+    "citizen-services",
+    "public-administration",
+    "dashboard"
+  ],
+  "author": "vivin26bscit-sys",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vivin26bscit-sys/officely.git"
+  }
+}
